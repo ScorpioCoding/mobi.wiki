@@ -2,5 +2,9 @@
 
 Quickstart project Mobi is a Laravel boilerplate with built-in features:
 
-### Separation of Frontend and Backend application:
+#### Index
+1.  Separation of front and backend application
+2.  Language, locale friendly uri
+3.  Backend Authentication only
+4.   
 
